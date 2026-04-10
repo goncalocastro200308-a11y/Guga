@@ -424,8 +424,9 @@ void UpdatePulseBlend(struct PulseBlend *pulseBlend)
             break;
 #ifdef UBFIX
         case -2:
-#endif
+#else
         case 2:
+#endif
             if (pulseBlendPalette->fadeDirection)
                 pulseBlendPalette->blendCoeff = 0;
             else
